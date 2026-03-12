@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="book.css">
+</head>
+<body>
+      
+    <div class="container">
+
+        <h1>Booking App</h1>
+        <p>Select a date and time:</p>
+        <input type="datetime-local" id="bookingDateTime">
+
+        <button onclick="bookAppointment()">Book Appointment</button>
+
+        <div id="confirmationMessage"></div>
+
+        <h2>Booked Appointment's</h2>
+        <ul id="appointmentsList"></ul>
+
+    </div>
+
+
+    <script src="book.js"></script>
+</body>
+</html>
